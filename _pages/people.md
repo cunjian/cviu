@@ -28,6 +28,7 @@ author_profile: true
 
 ### Former PhD Students
 * Jingyu Lin (PhD, 12/2026).
+  
   Dissertation: Human-Centric Generative Models for Identity-Preserving Visual Synthesis
   
 * [Xin Ma](https://scholar.google.com.hk/citations?hl=en&user=dN8QWCQAAAAJ) (PhD, 03/2026).
