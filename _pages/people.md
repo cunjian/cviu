@@ -11,7 +11,6 @@ author_profile: true
 
 ### PhD Students
 * [Qiang Gao](https://scholar.google.com/citations?user=aDVMv3cAAAAJ&hl=en) (Medical AI)
-* Jingyu Lin (Deep Generative Models)
 * [Jing Xu](https://scholar.google.com/citations?user=IgWwy2UAAAAJ&hl=en) (Deep Generative Models)
 * Jingjiao You (3D Reconstruction)
 * [Shikun Zhang](https://scholar.google.com/citations?hl=en&user=5HpPqwsAAAAJ&authuser=1) (3D Reconstruction)
@@ -28,6 +27,9 @@ author_profile: true
 * Haojie Li (MS, 09/2023 - Present)
 
 ### Former PhD Students
+* Jingyu Lin (PhD, 12/2026).
+  Dissertation: Human-Centric Generative Models for Identity-Preserving Visual Synthesis
+  
 * [Xin Ma](https://scholar.google.com.hk/citations?hl=en&user=dN8QWCQAAAAJ) (PhD, 03/2026).
   
   Dissertation: Conditional Visual Content Creation Based on Generative Models.
